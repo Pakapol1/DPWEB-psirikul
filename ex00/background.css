@@ -1,0 +1,11 @@
+body {
+	margin: 20px;
+	background-color: white;
+	transition: background-color 0.2s ease;
+}
+
+button {
+	padding: 8px 14px;
+	font-size: 16px;
+	cursor: pointer;
+}
